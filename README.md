@@ -1,8 +1,24 @@
-# test-1
-깃허브 사용법을 연습하고 있습니다.
+# 텍스트 꾸미기
 
-작성한 소스에 대한 간단한 소개글을 작성합니다.
+**GitHub**는 *원격 저장소*를 제공하~는 서비스이~기 때문에
 
-여기에.......
+온라인 상에서 Git의 ***버전 관리 기능***을 사용할 수 있습니다.
 
-마크다운 문법을 활용해서 README 내용을 입력합니다.
+한 줄 짜리 소스 코드는 `function add(x, y) { return x+y;}` 처럼 사용합니다.
+
+```
+자바스크립트 코드
+<script>
+ let now = new Date();
+ let display = new.toLocaleTimeString();
+...
+</script>
+```
+소스코드 입력 끝
+
+주소입력
+<https://www.naver.com>
+
+[네이버](https://www.naver.com)
+
+[구글](https://www.google.com, "클릭하면 구글 홈페이지로 이동합니다.")
